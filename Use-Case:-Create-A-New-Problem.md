@@ -12,11 +12,12 @@
 **Basic Flow:**  
 
 1. Patient indicates they wish to create a new problem
-2. Patient is brought to a form to create a new problem.
+2. Application navigates to a problem creation form.
 3. Patient notes a title for the problem
 4. Patient notes a date started for the problem
 5. Patient notes a brief description for the problem.
 6. Patient submits the form to create a new problem.
+7. Application navigates to the newly created problem.
 
 **Alternative Flow:**  
 
@@ -35,6 +36,7 @@
 6.2.2 Application does not proceed.  
 6.2.3 Application prompts regarding the character constraint.  
 6.2.4 Goto 6    
+
 **Qualities:**  
 
 * The application should guide the user in data entry. 
@@ -47,7 +49,7 @@
 * Users must be able to create problems offline and sync them later.
 
 ## Relationships
-**Includes:**  
+**Includes:**  View A Problem
 **Extends:**  
 **Related Artifacts:**  
 **Notes:**  
