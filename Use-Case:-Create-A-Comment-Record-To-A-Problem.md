@@ -1,4 +1,4 @@
-# Use Case: Care Provider Create A Record To A Problem (ID: CP1)
+# Use Case: Create A Comment Record To A Problem (ID: CP1)
 
 ## Details  
 
