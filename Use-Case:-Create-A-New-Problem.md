@@ -49,7 +49,7 @@
 * Users must be able to create problems offline and sync them later.
 
 ## Relationships
-**Includes:**  View A Problem
+**Includes:**  View A Problem  
 **Extends:**  
 **Related Artifacts:**  
 **Notes:**  
