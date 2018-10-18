@@ -12,6 +12,7 @@
 [Create Patient Profile](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-Create-Patient-Profile)  
 [Edit Patient Profile](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-Edit-Patient-Profile)   
 [Add Body Location Photograph](https://github.com/CMPUT301F18T11/medicam/wiki/Add-Body-Location-Photograph)  
+[Choose Body Location](https://github.com/CMPUT301F18T11/medicam/wiki/Choose-Body-Location)   
 
 ## Care Provider
 [Care Provider Create A Record To A Problem](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-Care-Provider-Create-A-Record-To-A-Problem)  
