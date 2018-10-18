@@ -6,7 +6,7 @@
 **Goals:**  User can see a map of all recorded geo locations at once for a given problem.  
 **Triggers:**  User expresses intention to review a map locations for a selected problem.  
 **Preconditions:**  User is logged into an account with permissions to view the select problem and has selected a problem.  
-**Post-conditions:**  User is displayed map of all recorded geo-locations as points.  
+**Post-conditions:**  User is displayed map with all recorded geo-locations as points.  
 
 ## Flow  
 **Basic Flow:**  
