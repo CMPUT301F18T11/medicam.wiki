@@ -13,8 +13,7 @@
 1. Care Provider indicates they wish to attach a record to a problem.
 2. Application prompts Care Provider with a form to create the record.  
 3. Care Provider submits filled form.  
-4. Application creates record and adds the record to the list of records for this problem.  
-
+4. Application navigates to new form where Care Provider can view the problem's records.
 
 **Alternative Flow:** 
 
@@ -35,6 +34,6 @@
 ## Relationships
 **Includes:**  
 **Extends:**  Create A Record To A Problem  
-**Related Artifacts:**  
+**Related Artifacts:**  View A Record To A Problem  
 **Notes:**  
 **Open Issues:**  
