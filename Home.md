@@ -12,7 +12,8 @@ Welcome to the medicam wiki!
 [Delete A Patient's Problem](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-Delete-A-Patient's-Problem)  
 [Patient Create Record To A Problem](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-Patient-Creates-A-Record-To-A-Problem)  
 [View Photo Slideshow Related To A Problem](https://github.com/CMPUT301F18T11/medicam/wiki/Use-case:-View-Photo-Slideshow-Related-To-A-Problem)  
-[Create Patient Profile](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-Create-Patient-Profile)  
+[Create Patient Profile](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-Create-Patient-Profile)
+[Edit Patient Profile](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-Edit-Patient-Profile)  
 
 ## Care Provider
 Care Provider Create A Record To A Problem
