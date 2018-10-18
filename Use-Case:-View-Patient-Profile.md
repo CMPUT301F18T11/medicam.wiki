@@ -10,7 +10,7 @@
 
 ## Flow  
 **Basic Flow:**  
-1. User indicates they wish to review a patient profile.
+1. User indicates they wish to review a patient profile.  
 2. Application displays new form where profile details are displayed.  
 
 **Alternative Flow:** 
@@ -22,6 +22,6 @@
 ## Relationships
 **Includes:**  
 **Extends:**  
-**Related Artifacts:**  
+**Related Artifacts:**  Edit Patient Profile  
 **Notes:**  
 **Open Issues:**  
