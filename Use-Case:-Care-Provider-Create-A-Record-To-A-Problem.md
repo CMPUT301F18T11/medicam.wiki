@@ -10,10 +10,10 @@
 
 ## Flow  
 **Basic Flow:**  
-1. Patient indicates they wish to attach a record to a problem.
-2. Patient is brought to form to create a record.
-7. Patient may add a comment, they are queried for the comment.
-8. Patient submits the form to create a record for a problem.
+1. Care Provider indicates they wish to attach a record to a problem.
+2. Application prompts Care Provider with a form to create the record.  
+3. Care Provider submits filled form.  
+4. Application creates record and adds the record to the list of records for this problem.  
 
 
 **Alternative Flow:** 
@@ -30,7 +30,7 @@
 
 * The application should guide the user in data entry. 
 
-**Constraints:**  
+**Constraints:** Care Provider may create records with a title and a comment.    
 
 ## Relationships
 **Includes:**  
