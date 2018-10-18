@@ -26,10 +26,10 @@
 
 ## Exceptions & Qualities & Constraints
 **Exceptions:**  
-8.1.1 Photo a is over the file size.
+8.1.1 Photo a is over the file size.  
 8.1.2 Application does not proceed.  
 8.1.3 Application prompts regarding the constraint.  
-8.1.5 Goto 8
+8.1.4 Goto 8
 
 8.2.1 Description is over the character limit  
 8.2.2 Application does not proceed.  
