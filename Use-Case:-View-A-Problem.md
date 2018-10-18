@@ -1,4 +1,4 @@
-# Use Case: View A Problem (ID: C4)
+# Use Case: View A Problem (ID: C6)
 
 ## Details  
 
