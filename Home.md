@@ -9,3 +9,11 @@ Welcome to the medicam wiki!
 [View A Problem](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-View-A-Problem)  
 [View List of Problems](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-View-List-of-Problems)  
 [Edit A Patient's Problem](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-Edit-A-Patient's-Problem)  
+[Delete A Patient's Problem](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-Delete-A-Patient's-Problem)  
+[Patient Create Record To A Problem](https://github.com/CMPUT301F18T11/medicam/wiki/Patient-Creates-A-Record-To-A-Problem)
+
+## Care Provider
+
+
+## Common
+[View A Record To A Problem](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-View-A-Record-To-A-Problem)
