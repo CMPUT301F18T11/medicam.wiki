@@ -3,3 +3,6 @@ Welcome to the medicam wiki!
 
 # Requirements Specification
 [**Use Cases**](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Cases)
+[**User Interface Mockups**](https://github.com/CMPUT301F18T11/medicam/wiki/User-Interface-Mockups)  
+[**Story Boards**](https://github.com/CMPUT301F18T11/medicam/wiki/Story-boards)  
+[**Glossary**](https://github.com/CMPUT301F18T11/medicam/wiki/Glossary)
