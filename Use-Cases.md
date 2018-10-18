@@ -5,13 +5,24 @@
 
 
 ## Patient
+
+#### Problem Related
 [Create A New Problem](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-Create-A-New-Problem)  
 [Edit A Patient's Problem](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-Edit-A-Patient's-Problem)  
 [Delete A Patient's Problem](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-Delete-A-Patient's-Problem)  
+
+### Record Related
 [Patient Create Record To A Problem](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-Patient-Creates-A-Record-To-A-Problem)  
-[View Photo Slideshow Related To A Problem](https://github.com/CMPUT301F18T11/medicam/wiki/Use-case:-View-Photo-Slideshow-Related-To-A-Problem)  
+
+### Profile Related
 [Create Patient Profile](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-Create-Patient-Profile)  
 [Edit Patient Profile](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-Edit-Patient-Profile)   
+
+### View Related
+[View Photo Slideshow Related To A Problem](https://github.com/CMPUT301F18T11/medicam/wiki/Use-case:-View-Photo-Slideshow-
+Related-To-A-Problem)    
+
+### Photos Related
 [Add Body Location Photograph](https://github.com/CMPUT301F18T11/medicam/wiki/Add-Body-Location-Photograph)  
 [Choose Body Location](https://github.com/CMPUT301F18T11/medicam/wiki/Choose-Body-Location)   
 
