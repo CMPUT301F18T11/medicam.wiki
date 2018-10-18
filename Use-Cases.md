@@ -1,6 +1,9 @@
 # Use Cases
 [Use Case: Template](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-Template)
 
+[Use Case - User Story Mapping](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case---User-Story-Mapping)  
+
+
 ## Patient
 [Create A New Problem](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-Create-A-New-Problem)  
 [View A Problem](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-View-A-Problem)  
