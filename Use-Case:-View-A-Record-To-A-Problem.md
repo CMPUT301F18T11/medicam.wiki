@@ -1,0 +1,34 @@
+# Use Case: Patient Creates A Record To A Problem (ID: C1)
+
+## Details  
+
+**Participating Actors:**  Patient, Care Provider
+**Goals:**  User can review record details.
+**Triggers:**  User expresses intention to review a selected record.
+**Preconditions:**  User is logged in and has selected a record.    
+**Post-conditions:**  User returned the details and attachments of a record.
+
+## Flow  
+**Basic Flow:**  
+1. User selects a record to review.  
+2. User is brought to a form to view the problem.  
+3. User may choose to view attachments of the record. If so, user is taken to review the attachment.  
+
+
+**Alternative Flow:** 
+
+
+## Exceptions & Qualities & Constraints
+**Exceptions:**  None  
+**Qualities:** 
+* User should be able to navigate to edit or delete the record if they have permissions to do so.
+  
+**Constraints:**  None  
+
+
+## Relationships
+**Includes:**  
+**Extends:**  
+**Related Artifacts:**  
+**Notes:**  
+**Open Issues:**  
