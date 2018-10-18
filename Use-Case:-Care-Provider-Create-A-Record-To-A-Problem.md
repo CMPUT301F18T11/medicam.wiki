@@ -6,7 +6,7 @@
 **Goals:**  Care Provider can create a comment record and associate that record to a problem.  
 **Triggers:**  Care Provider expresses intention to create a new record.  
 **Preconditions:**  Care Provider is logged in and has selected a problem.    
-**Post-conditions:**  Care Provider is returned to where they were or the problem's details.  
+**Post-conditions:**  Care Provider creates a comment record on the selected problem.  
 
 ## Flow  
 **Basic Flow:**  
