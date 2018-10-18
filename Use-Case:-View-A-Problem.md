@@ -2,10 +2,10 @@
 
 ## Details  
 
-**Participating Actors:** Patient    
-**Goals:**  Patient is returned the details related to their selected problem.  
-**Triggers:**  The patient selects a problem they wish to review in detail.  
-**Preconditions:**   Patient is logged into the application and selected a problem.  
+**Participating Actors:** User
+**Goals:**  User is returned the details related to their selected problem.  
+**Triggers:**  The user selects a problem they wish to review in detail.  
+**Preconditions:**   User has selected a problem.
 **Post-conditions:**  Patient is returned the problem's details.  
 
 ## Flow  
@@ -38,8 +38,8 @@
 The form should load in a reasonable amount of time.
 
 ## Relationships
-**Includes:**  View A Record To A Problem, Edit A Patient's Problem, Delete A Patient's Problem  
+**Includes:**  
 **Extends:**  
-**Related Artifacts:**  
+**Related Artifacts:**  View A Record To A Problem, Edit A Patient's Problem, Delete A Patient's Problem  
 **Notes:**  
 **Open Issues:**  
