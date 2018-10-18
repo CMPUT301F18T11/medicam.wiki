@@ -3,10 +3,10 @@
 ## Details  
 
 **Participating Actors:** Patient  
-**Goals:** Store photograph of a body location  
-**Triggers:** Patient pushes button for editing body-location's photographs  
-**Preconditions:** Application is in profile screen.    
-**Post-conditions:** Photograph is associated with appropriate body-location type and uploaded to server    
+**Goals:** Store photograph of a body location.   
+**Triggers:** Patient express's intention to edit body-location's photographs.  
+**Preconditions:** Patient is logged in.  
+**Post-conditions:** Body-location photos are updated.  
 
 ## Flow  
 **Basic Flow:**  
