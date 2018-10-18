@@ -3,3 +3,9 @@ Welcome to the medicam wiki!
 
 # Requirements Specification
 [**Use Cases**](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Cases)
+
+## Patient
+[Create A New Problem](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-Create-A-New-Problem)  
+[View A Problem](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-View-A-Problem)  
+[View List of Problems](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-View-List-of-Problems)  
+[Edit A Patient's Problem](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-Edit-A-Patient's-Problem)  
