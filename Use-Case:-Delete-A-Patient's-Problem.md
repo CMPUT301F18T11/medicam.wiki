@@ -11,12 +11,16 @@
 ## Flow  
 **Basic Flow:**  
 1. Patient selects a problem to they wish to delete
-2. Patient is brought to a form to edit the problem.
-3. Patient indicates they wish to delete the problem.
-4. Patient confirms they wish to delete the problem.
-5. Patient submits the form to delete their problem.
+2. Application navigates to problem deletion form.  
+3. Patient confirms they wish to delete the problem.  
+4. Patient submits the form to delete their problem.  
+5. Application navigates to list of patient's problems.  
 
 **Alternative Flow:** None  
+
+3.1.1 Patient decides not to decide problem.
+3.1.2 Application navigates to list of patient's problems.  
+
 
 ## Exceptions & Qualities & Constraints
 **Exceptions:**  
@@ -32,6 +36,6 @@
 ## Relationships
 **Includes:**  
 **Extends:**  
-**Related Artifacts:**  
+**Related Artifacts:**  View List of Problems  
 **Notes:**  
 **Open Issues:**  
