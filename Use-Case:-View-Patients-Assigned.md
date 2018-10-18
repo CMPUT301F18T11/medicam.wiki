@@ -6,7 +6,7 @@
 **Goals:**  Care Provider can view their assigned patients.  
 **Triggers:**  Care Provider expresses intent review their assigned patients.  
 **Preconditions:**  Care Provider is logged in.    
-**Post-conditions:**  Care Provider is displayed a list of assigned patients.  
+**Post-conditions:**  Care Provider is returned a list of assigned patients.  
 
 ## Flow  
 **Basic Flow:**  
