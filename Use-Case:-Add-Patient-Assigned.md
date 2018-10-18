@@ -11,8 +11,9 @@
 ## Flow  
 **Basic Flow:**  
 1. Care Provider indicates they wish to review assigned patients.  
-2. Care Provider is brought to a new form.  
+2. Application navigates to new form where Care Provider can assign new patients.  
 3. Care Provider submits the patient’s userid.  
+4. Application navigates to new form where they can review their assigned patients.  
 
 **Alternative Flow:** 
 ## Exceptions & Qualities & Constraints
@@ -39,6 +40,6 @@
 ## Relationships
 **Includes:**  
 **Extends:**  
-**Related Artifacts:**  
+**Related Artifacts:**  View Patients Assigned  
 **Notes:**  
 **Open Issues:**  
