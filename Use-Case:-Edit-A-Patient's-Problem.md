@@ -11,11 +11,12 @@
 ## Flow  
 **Basic Flow:**  
 1. Patient indicates they wish to edit one of their problems.  
-2. Patient is brought to a form to edit the problem.  
+2. Application navigates to form where patient can edit the selected problem.  
 3. Patient can review the title of their problem.  
 4. Patient can review the date of their problem.  
 5. Patient can review the description of their problem.  
 6. Patient submits the form to edit their problem.  
+7. Application navigates to form where patient can view the updated selected problem.  
 
 **Alternative Flow:** None  
 
@@ -46,6 +47,6 @@
 ## Relationships
 **Includes:**  
 **Extends:**  
-**Related Artifacts:**  
+**Related Artifacts:**  View A Problem
 **Notes:**  
 **Open Issues:**  
