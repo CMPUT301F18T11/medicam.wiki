@@ -2,10 +2,10 @@
 
 ## Details  
 
-**Participating Actors:** Patient, Care Provider  
+**Participating Actors:** User   
 **Goals:**  User can browse problems relevant to them.  
 **Triggers:**  User indicates they wish to review all problems relevant to them.  
-**Preconditions:**   Patient is logged into the application.    
+**Preconditions:**   User is logged into the application.    
 **Post-conditions:**  All relevant problems are listed for the user.  
 
 ## Flow  
