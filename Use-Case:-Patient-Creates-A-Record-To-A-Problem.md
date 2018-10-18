@@ -10,18 +10,18 @@
 ## Flow  
 **Basic Flow:**  
 1. Patient indicates they wish to attach a record to a problem.
-2. Patient is brought to form to create a record.
+2. Application navigates to form to create a new record.  
 3. Patient may add a title.
 4. Patient may add a photos, they are queried the photo’s location or to take a photo.
 5. Patient may add a geo-location, they are queried for the location.
 6. Patient may add a body-location, they are queried for the location.
 7. Patient may add a comment, they are queried for the comment.
 8. Patient submits the form to create a record for a problem.
-
+9. Application navigates to form to view the created record.  
 
 **Alternative Flow:** 
 
-* Patient may clear attachments to records after 4. if one is present.
+4.1.1 Patient may clear attachments to records after 4. if one is present.
 
 
 ## Exceptions & Qualities & Constraints
@@ -49,6 +49,6 @@
 ## Relationships
 **Includes:**  
 **Extends:**  
-**Related Artifacts:**  
+**Related Artifacts:**  View A Record To A Problem  
 **Notes:**  
 **Open Issues:**  
