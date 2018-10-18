@@ -18,9 +18,6 @@
 [Create Patient Profile](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-Create-Patient-Profile)  
 [Edit Patient Profile](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-Edit-Patient-Profile)   
 
-##### View Related
-[View Photo Slideshow Related To A Problem](https://github.com/CMPUT301F18T11/medicam/wiki/Use-case:-View-Photo-Slideshow-Related-To-A-Problem)    
-
 ##### Photos Related
 [Add Body Location Photograph](https://github.com/CMPUT301F18T11/medicam/wiki/Add-Body-Location-Photograph)  
 [Choose Body Location](https://github.com/CMPUT301F18T11/medicam/wiki/Choose-Body-Location)   
@@ -51,3 +48,6 @@
 
 ##### Map Related
 [View Map Of Recorded GeoLocations](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-View-Map-Of-Recorded-GeoLocations)  
+
+##### View Related
+[View Photo Slideshow Related To A Problem](https://github.com/CMPUT301F18T11/medicam/wiki/Use-case:-View-Photo-Slideshow-Related-To-A-Problem)    
