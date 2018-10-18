@@ -17,8 +17,14 @@
 
 **Alternative Flow:**  
 
-3. Patient indicates they wish to review a record associated to the problem.  
-4. Application starts a new form where patient can we view details of the record.
+3.1 Patient indicates they wish to review a record associated to the problem.  
+4.1 Application starts a new form where patient can we view details of the record.  
+
+3.2 Patient indicates they wish to edit problem.  
+4.2 Application starts a new form where patient can edit details of the problem.  
+
+3.3 patient indicates they wish to delete the problem.
+4.2 Application starts a new form where patient can delete the problem.  
 
 ## Exceptions & Qualities & Constraints
 **Exceptions:**  None  
@@ -32,7 +38,7 @@
 The form should load in a reasonable amount of time.
 
 ## Relationships
-**Includes:**  View A Record To A Problem  
+**Includes:**  View A Record To A Problem, Edit A Patient's Problem, Delete A Patient's Problem  
 **Extends:**  
 **Related Artifacts:**  
 **Notes:**  
