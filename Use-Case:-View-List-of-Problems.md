@@ -19,8 +19,10 @@
 
 **Alternative Flow:**  
 
-3.1 If the user has no problems associated with them, this should be noted and presented by the application.  
+3.1.1 If the user has no problems associated with them, this should be noted and presented by the application.  
 
+3.2.1 User may select a problem to view.
+3.2.2 Application navigates to form where problem details are displayed.  
 
 ## Exceptions & Qualities & Constraints
 **Exceptions:**  None    
@@ -28,7 +30,7 @@
 **Qualities:**  
 
 * The user should be able to investigate a problem’s details easily from the list. 
-* The list of problems should be sorted in a logical way.
+* The list of problems should be sorted in a logical way.  
 
 **Constraints:**  
 
@@ -36,6 +38,6 @@
 ## Relationships
 **Includes:**  
 **Extends:**  
-**Related Artifacts:**  
+**Related Artifacts:**  View A Problem  
 **Notes:**  
 **Open Issues:**  
