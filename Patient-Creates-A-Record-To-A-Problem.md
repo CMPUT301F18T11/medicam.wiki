@@ -1,4 +1,4 @@
-# Use Case: Edit A Patient's Problem (ID: P5)
+# Use Case: Edit A Patient's Problem (ID: P6)
 
 ## Details  
 
