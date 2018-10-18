@@ -20,6 +20,7 @@
 8. Application displays marker of location detected to be tapped and asks for confirmation.  
 9. Patient confirms location.  
 10. Application stores location, associating it with the image and record.  
+  
 **Alternative Flow:**  
 
 
