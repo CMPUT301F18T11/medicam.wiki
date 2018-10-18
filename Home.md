@@ -3,26 +3,3 @@ Welcome to the medicam wiki!
 
 # Requirements Specification
 [**Use Cases**](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Cases)
-
-## Patient
-[Create A New Problem](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-Create-A-New-Problem)  
-[View A Problem](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-View-A-Problem)  
-[View List of Problems](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-View-List-of-Problems)  
-[Edit A Patient's Problem](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-Edit-A-Patient's-Problem)  
-[Delete A Patient's Problem](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-Delete-A-Patient's-Problem)  
-[Patient Create Record To A Problem](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-Patient-Creates-A-Record-To-A-Problem)  
-[View Photo Slideshow Related To A Problem](https://github.com/CMPUT301F18T11/medicam/wiki/Use-case:-View-Photo-Slideshow-Related-To-A-Problem)  
-[Create Patient Profile](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-Create-Patient-Profile)  
-[Edit Patient Profile](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-Edit-Patient-Profile)  
-
-## Care Provider
-[Care Provider Create A Record To A Problem](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-Care-Provider-Create-A-Record-To-A-Problem)  
-[View Patients Assigned](https://github.com/CMPUT301F18T11/medicam/wiki/Case-Use:-View-Patients-Assigned)   
-[Add Patients Assigned](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-Add-Patient-Assigned)  
-
-## Common
-[View A Record To A Problem](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-View-A-Record-To-A-Problem)  
-[Edit A Record To A Problem](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-Edit-A-Record-To-A-Problem)  
-[Delete A Record To A Problem](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-Delete-A-Record-To-A-Problem)  
-[View Patient Profile](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-View-Patient-Profile)  
-[View Map Of Recorded GeoLocations](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-View-Map-Of-Recorded-GeoLocations)
