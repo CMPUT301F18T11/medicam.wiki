@@ -51,8 +51,8 @@
 * Users must be able to create problems offline and sync them later.
 
 ## Relationships
-**Includes:**  View A Problem  
+**Includes:**  
 **Extends:**  
-**Related Artifacts:**  
+**Related Artifacts:**  View A Problem  
 **Notes:**  
 **Open Issues:**  
