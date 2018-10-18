@@ -4,9 +4,9 @@
 
 **Participating Actors:**  Patient  
 **Goals:**  Patient deletes a problem they no longer wish to record.  
-**Triggers:**  Patient indicates they wish to delete a selected problem
+**Triggers:**  Patient indicates they wish to delete a selected problem  
 **Preconditions:**  Patient is logged in and has selected a problem.  
-**Post-conditions:**  Patient is returned to where they were or to a view of their problems.
+**Post-conditions:**  Problem is deleted as per Patient's request.  
 
 ## Flow  
 **Basic Flow:**  
