@@ -34,7 +34,7 @@
 
 ## Relationships
 **Includes:**  
-**Extends:**  
+**Extends:**  Create A Record To A Problem  
 **Related Artifacts:**  
 **Notes:**  
 **Open Issues:**  
