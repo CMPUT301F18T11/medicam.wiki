@@ -12,13 +12,13 @@
 **Basic Flow:**  
 
 1. Patient indicates they wish to review a problem's details.  
-2. Patient is brought to a form where they can review a problem's details.
+2. Application starts new form where user can view details and records associated to problem.  
 
 
 **Alternative Flow:**  
 
-* None 
-
+3. Patient indicates they wish to review a record associated to the problem.  
+4. Application starts a new form where patient can we view details of the record.
 
 ## Exceptions & Qualities & Constraints
 **Exceptions:**  None  
@@ -32,7 +32,7 @@
 The form should load in a reasonable amount of time.
 
 ## Relationships
-**Includes:**  
+**Includes:**  View A Record To A Problem  
 **Extends:**  
 **Related Artifacts:**  
 **Notes:**  
