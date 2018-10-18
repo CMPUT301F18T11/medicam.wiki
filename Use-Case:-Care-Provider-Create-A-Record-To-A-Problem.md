@@ -30,7 +30,7 @@
 
 * The application should guide the user in data entry. 
 
-**Constraints:** Care Provider may create records with a title and a comment.    
+**Constraints:** Care Provider may only create records with a title and a comment.    
 
 ## Relationships
 **Includes:**  
