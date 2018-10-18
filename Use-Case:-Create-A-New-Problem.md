@@ -6,7 +6,7 @@
 **Goals:**  A new problem is created and associated to the patient.  
 **Triggers:**  The patient indicates they wish to create a new problem.  
 **Preconditions:**   Patient is logged into the application.  
-**Post-conditions:**  Patient is returned to their place beforehand or returned the new problem.
+**Post-conditions:**  New Problem is created and associated with Patient.
 
 ## Flow  
 **Basic Flow:**  
