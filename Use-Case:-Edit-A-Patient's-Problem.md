@@ -6,7 +6,7 @@
 **Goals:**  Problem's details are updated according to patient's wishes.  
 **Triggers:**  Patient indicates they wish to update a selected problem.  
 **Preconditions:**  Patient is logged in and has selected a problem.  
-**Post-conditions:**  Patient is returned to where they were or the edited problem's details.  
+**Post-conditions:**  Problem's details are modified as per Patient's request.
 
 ## Flow  
 **Basic Flow:**  
