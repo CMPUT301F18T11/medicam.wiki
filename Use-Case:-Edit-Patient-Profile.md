@@ -18,8 +18,9 @@
 6. Application navigates to form where Patient can view their profile. 
 
 
-**Alternative Flow:** 
-
+**Alternative Flow:**   
+3.1.1 Patient indicates they no longer wish to edit their contact information.    
+3.1.2 Application navigates to the previous form.  
 
 ## Exceptions & Qualities & Constraints
 **Exceptions:**  
