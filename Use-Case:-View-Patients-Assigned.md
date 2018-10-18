@@ -10,13 +10,16 @@
 
 ## Flow  
 **Basic Flow:**  
-1. Care Provider indicates they wish to review assigned patients.
-2. Care Provider is brought to a new form of list of patients.
+1. Care Provider indicates they wish to review assigned patients.  
+2. Application is brought to form of list of patients currently assigned to them.  
 
 
 **Alternative Flow:** 
 
-* Care Provider may not have any assigned patients. The application should issue a prompt is this is so.
+3.1.1 Care Provider may not have any assigned patients. The application should issue a prompt is this is so.
+
+3.2.1 Care Provider may choose to assign a new patient to themselves.
+3.2.2 Application navigates to patient assignment form.  
 
 ## Exceptions & Qualities & Constraints
 **Exceptions:**  
@@ -30,6 +33,6 @@
 ## Relationships
 **Includes:**  
 **Extends:**  
-**Related Artifacts:**  
+**Related Artifacts:**  Add Patients Assigned  
 **Notes:**  
 **Open Issues:**  
