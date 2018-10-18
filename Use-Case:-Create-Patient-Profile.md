@@ -3,7 +3,7 @@
 ## Details  
 
 **Participating Actors:**  Patient  
-**Goals:**  Patient can create a profile
+**Goals:**  Patient can create a profile  
 **Triggers:**  Patient expresses intention to create a new profile.  
 **Preconditions:**  Patient is not logged in.    
 **Post-conditions:**  Patient is returned to their profile details.  
