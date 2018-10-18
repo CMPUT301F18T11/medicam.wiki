@@ -11,11 +11,11 @@
 ## Flow  
 **Basic Flow:**  
 1. Patient indicates they wish to update their contact information.
-2. Patient is brought to a new form.
+2. Application navigates to form where Patient can edit their profile.  
 3. Patient enters a phone number.
 4. Patient enters an email address.
 5. Patient submits the form.
-
+6. Application navigates to form where Patient can view their profile. 
 
 
 **Alternative Flow:** 
@@ -33,6 +33,6 @@
 ## Relationships
 **Includes:**  
 **Extends:**  
-**Related Artifacts:**  
+**Related Artifacts:**  View Patient Profile  
 **Notes:**  
 **Open Issues:**  
