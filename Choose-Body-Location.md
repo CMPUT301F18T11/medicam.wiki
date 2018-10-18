@@ -31,6 +31,14 @@
 5.1 Patient pushes return button.  
 5.2 Application records the body part but no image is associated for body location.  
 
-7.1 Patient
+7.1 Patient pushes return button.  
+7.2 (goto 4).  
+
+9.1 Patient does not confirm location.  
+9.2 (goto 6).  
+
+10.1 Connection to server is offline.  
+10.2 Application defers server update until connection is restored.  
+
 **Qualities:**  
 **Constraints:**  
