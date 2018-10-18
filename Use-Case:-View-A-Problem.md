@@ -2,10 +2,10 @@
 
 ## Details  
 
-**Participating Actors:** User
+**Participating Actors:** User  
 **Goals:**  User is returned the details related to their selected problem.  
 **Triggers:**  The user selects a problem they wish to review in detail.  
-**Preconditions:**   User has selected a problem.
+**Preconditions:**   User has selected a problem.  
 **Post-conditions:**  Patient is returned the problem's details.  
 
 ## Flow  
