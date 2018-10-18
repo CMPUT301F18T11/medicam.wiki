@@ -17,6 +17,9 @@
 
 **Alternative Flow:** 
 
+3.1.1 User indicates they no longer wish to delete the record.  
+3.1.2 Application navigates back to previous form.  
+
 ## Exceptions & Qualities & Constraints
 **Exceptions:**  None  
 **Qualities:** None  
@@ -24,6 +27,6 @@
 ## Relationships
 **Includes:**  
 **Extends:**  
-**Related Artifacts:**  
+**Related Artifacts:**  View A Record To A Problem,  Edit A Record To A Problem  
 **Notes:**  
 **Open Issues:**  
