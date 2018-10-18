@@ -17,7 +17,9 @@ Welcome to the medicam wiki!
 
 ## Care Provider
 Care Provider Create A Record To A Problem  
-[View Patients Assigned](https://github.com/CMPUT301F18T11/medicam/wiki/Case-Use:-View-Patients-Assigned) 
+[View Patients Assigned](https://github.com/CMPUT301F18T11/medicam/wiki/Case-Use:-View-Patients-Assigned)   
+[Add Patients Assigned](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-Add-Patient-Assigned)  
+
 ## Common
 [View A Record To A Problem](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-View-A-Record-To-A-Problem)  
 [Edit A Record To A Problem](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-Edit-A-Record-To-A-Problem)  
