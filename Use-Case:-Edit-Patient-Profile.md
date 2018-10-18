@@ -6,7 +6,7 @@
 **Goals:**  Patient can edit their profile.  
 **Triggers:**  Patient expresses intention to edit their profile information.  
 **Preconditions:**  Patient is logged in.    
-**Post-conditions:**  Patient is returned to their profile details.  
+**Post-conditions:**  Patient profile is modified as per patient's request.  
 
 ## Flow  
 **Basic Flow:**  
