@@ -20,18 +20,27 @@
 
 **Alternative Flow:** None  
 
+3.1.1 Patient indicates they do not wish to edit their selected problem.
+3.1.2 Application returns the the form they were present beforehand.
+
+3.2.1 Patient indicates they wish to delete the selected problem.
+3.2.2 Application navigates to the deletion form.  
+
+
 ## Exceptions & Qualities & Constraints
 **Exceptions:**  
 
 6.1.1 Title is over the character limit  
 6.1.2 Application does not proceed.  
 6.1.3 Application prompts regarding the character constraint.  
-6.1.4 Goto 6  
+6.1.4 Patient enters a new title.  
+6.1.5 Goto 6  
 
 6.2.1 Description is over the character limit  
 6.2.2 Application does not proceed.  
 6.2.3 Application prompts regarding the character constraint.  
-6.2.4 Goto 6    
+6.1.4 Patient enters a new title.  
+6.1.5 Goto 6  
 
 **Qualities:**  
 
@@ -47,6 +56,6 @@
 ## Relationships
 **Includes:**  
 **Extends:**  
-**Related Artifacts:**  View A Problem
+**Related Artifacts:**  View A Problem, Delete A Patient's Problem  
 **Notes:**  
 **Open Issues:**  
