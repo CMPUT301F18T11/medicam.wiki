@@ -6,7 +6,7 @@
 **Goals:**  User can delete a given record to a record.  
 **Triggers:**  User expresses intention to delete a selected record.  
 **Preconditions:**  User is logged in and has selected a record and has edit/delete permissions.  
-**Post-conditions:**  User returned the details of the problem or to where they were.
+**Post-conditions:**  Record selected is deleted from the problem.
 
 ## Flow  
 **Basic Flow:**  
