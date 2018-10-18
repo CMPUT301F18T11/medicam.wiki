@@ -6,7 +6,7 @@
 **Goals:**  User can edit details of a given record.  
 **Triggers:**  User expresses intention to edit a selected record.  
 **Preconditions:**  User is logged in and has selected a record and has edit permissions.  
-**Post-conditions:**  User returned the details of the edited record.    
+**Post-conditions:**  Record of problem edited as per User's request.  
 
 ## Flow  
 **Basic Flow:**  
