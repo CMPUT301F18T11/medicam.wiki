@@ -11,18 +11,24 @@
 ## Flow  
 **Basic Flow:**  
 1. User selects a record to edit.  
-2. User is brought to a form to edit the problem.  
-3. Patient may add/edit a title.
-4. Patient may add/edit a photos, they are queried the photo’s location or to take a photo.
-5. Patient may add/edit a geo-location, they are queried for the location.
-6. Patient may add/edit a body-location, they are queried for the location.
-7. Patient may add/edit a comment, they are queried for the comment.
-8. Patient submits the form to edit a record for a problem.
-
+2. Application navigates to form to edit record.
+3. User may add/edit a title.  
+4. User may add/edit a photos, they are queried the photo’s location or to take a photo.
+5. User may add/edit a geo-location, they are queried for the location.
+6. User may add/edit a body-location, they are queried for the location.
+7. User may add/edit a comment, they are queried for the comment.
+8. User submits the form to edit a record for a problem.
+9. Application navigates to view edited record.  
 
 **Alternative Flow:** 
 
 * Patient may clear attachments to records after 4. if one is present.
+
+3.1.1 User indicates they wish to delete the record.  
+3.2.1 Application navigates to form where user can confirm their intention.  
+
+3.2.1 User indicates they no longer wish to edit the record.  
+3.2.2 Application navigates back to previous form.  
 
 ## Exceptions & Qualities & Constraints
 **Exceptions:**  
@@ -47,6 +53,6 @@
 ## Relationships
 **Includes:**  
 **Extends:**  
-**Related Artifacts:**  
+**Related Artifacts:**  View A Record To A Problem,  Delete A Record To A Problem  
 **Notes:**  
 **Open Issues:**  
