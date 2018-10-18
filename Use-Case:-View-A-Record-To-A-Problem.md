@@ -29,6 +29,6 @@
 ## Relationships
 **Includes:**  
 **Extends:**  
-**Related Artifacts:**  
+**Related Artifacts:**  Edit A Record To A Problem, Delete A Record To A Problem  
 **Notes:**  
 **Open Issues:**  
