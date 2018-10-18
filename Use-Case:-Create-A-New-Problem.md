@@ -26,14 +26,15 @@
 ## Exceptions & Qualities & Constraints
 **Exceptions:**  
 
-6.1.1 Title is over the character limit
-6.1.2 Application does not proceed.
-6.1.3 Application prompts regarding the character constraint.
+6.1.1 Title is over the character limit  
+6.1.2 Application does not proceed.  
+6.1.3 Application prompts regarding the character constraint.  
+6.1.4 Goto 6  
 
-6.2.1 Description is over the character limit
-6.2.2 Application does not proceed.
-6.2.3 Application prompts regarding the character constraint.
-
+6.2.1 Description is over the character limit  
+6.2.2 Application does not proceed.  
+6.2.3 Application prompts regarding the character constraint.  
+6.2.4 Goto 6    
 **Qualities:**  
 
 * The application should guide the user in data entry. 
