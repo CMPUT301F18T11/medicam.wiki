@@ -11,7 +11,7 @@
 ## Flow  
 **Basic Flow:**  
 1. User selects a record to review.  
-2. User is brought to a form to view the problem.  
+2. Application displays properties of record.  
 3. User may choose to view attachments of the record. If so, user is taken to review the attachment.  
 
 
