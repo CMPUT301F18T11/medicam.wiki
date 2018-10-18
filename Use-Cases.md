@@ -32,7 +32,7 @@
 [Add Patients Assigned](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-Add-Patient-Assigned)  
 
 ##### Interact Patients
-[Care Provider Create A Record To A Problem](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-Care-Provider-Create-A-Record-To-A-Problem)  
+[Create A Comment Record To A Problem](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-Create-A-Comment-Record-To-A-Problem)
 
 ## Common
 
@@ -41,6 +41,7 @@
 [View List of Problems](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-View-List-of-Problems)  
 
 ##### Record Related
+[Create A Record To A Problem](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-Create-A-Record-To-A-Problem)  
 [View A Record To A Problem](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-View-A-Record-To-A-Problem)  
 [Edit A Record To A Problem](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-Edit-A-Record-To-A-Problem)  
 [Delete A Record To A Problem](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-Delete-A-Record-To-A-Problem)  
