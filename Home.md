@@ -15,7 +15,7 @@ Welcome to the medicam wiki!
 [Create Patient Profile](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-Create-Patient-Profile)  
 
 ## Care Provider
-
+Care Provider Create A Record To A Problem
 
 ## Common
 [View A Record To A Problem](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-View-A-Record-To-A-Problem)  
