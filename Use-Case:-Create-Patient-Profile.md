@@ -49,6 +49,6 @@
 ## Relationships
 **Includes:**  
 **Extends:**  
-**Related Artifacts:**  View Patient Profile
+**Related Artifacts:**  View Patient Profile  
 **Notes:**  
 **Open Issues:**  
