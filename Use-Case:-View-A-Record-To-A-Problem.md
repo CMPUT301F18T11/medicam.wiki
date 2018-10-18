@@ -2,11 +2,11 @@
 
 ## Details  
 
-**Participating Actors:**  Patient, Care Provider
-**Goals:**  User can review record details.
-**Triggers:**  User expresses intention to review a selected record.
-**Preconditions:**  User is logged in and has selected a record.    
-**Post-conditions:**  User returned the details and attachments of a record.
+**Participating Actors:**  Patient, Care Provider  
+**Goals:**  User can review record details.  
+**Triggers:**  User expresses intention to review a selected record.  
+**Preconditions:**  User is logged in and has selected a record.      
+**Post-conditions:**  User returned the details and attachments of a record.  
 
 ## Flow  
 **Basic Flow:**  
