@@ -14,28 +14,39 @@
 ##### Record Related
 [Patient Create Record To A Problem](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-Patient-Creates-A-Record-To-A-Problem)  
 
-#### Profile Related
+##### Profile Related
 [Create Patient Profile](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-Create-Patient-Profile)  
 [Edit Patient Profile](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-Edit-Patient-Profile)   
 
 ##### View Related
-[View Photo Slideshow Related To A Problem](https://github.com/CMPUT301F18T11/medicam/wiki/Use-case:-View-Photo-Slideshow-
-Related-To-A-Problem)    
+[View Photo Slideshow Related To A Problem](https://github.com/CMPUT301F18T11/medicam/wiki/Use-case:-View-Photo-Slideshow-Related-To-A-Problem)    
 
 ##### Photos Related
 [Add Body Location Photograph](https://github.com/CMPUT301F18T11/medicam/wiki/Add-Body-Location-Photograph)  
 [Choose Body Location](https://github.com/CMPUT301F18T11/medicam/wiki/Choose-Body-Location)   
 
 ## Care Provider
-[Care Provider Create A Record To A Problem](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-Care-Provider-Create-A-Record-To-A-Problem)  
+
+##### Manage Patients
 [View Patients Assigned](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-View-Patients-Assigned)   
 [Add Patients Assigned](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-Add-Patient-Assigned)  
 
+##### Interact Patients
+[Care Provider Create A Record To A Problem](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-Care-Provider-Create-A-Record-To-A-Problem)  
+
 ## Common
+
+##### Problem Related
+[View A Problem](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-View-A-Problem)  
+[View List of Problems](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-View-List-of-Problems)  
+
+##### Record Related
 [View A Record To A Problem](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-View-A-Record-To-A-Problem)  
 [Edit A Record To A Problem](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-Edit-A-Record-To-A-Problem)  
 [Delete A Record To A Problem](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-Delete-A-Record-To-A-Problem)  
+
+##### Profile Related
 [View Patient Profile](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-View-Patient-Profile)  
+
+##### Map Related
 [View Map Of Recorded GeoLocations](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-View-Map-Of-Recorded-GeoLocations)  
-[View A Problem](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-View-A-Problem)  
-[View List of Problems](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-View-List-of-Problems)  
