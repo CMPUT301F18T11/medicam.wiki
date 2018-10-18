@@ -6,8 +6,7 @@
 **Goals:**  Patient can create a record and associate that record to a problem.  
 **Triggers:**  Patient expresses intention to create a new record.  
 **Preconditions:**  Patient is logged in and has selected a problem.    
-**Post-conditions:**  Patient is returned to where they were or the problem's details.  
-
+**Post-conditions:**  A new record is created as per Patient's request, record is associated with problem.
 ## Flow  
 **Basic Flow:**  
 1. Patient indicates they wish to attach a record to a problem.
