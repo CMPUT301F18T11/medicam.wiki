@@ -3,10 +3,10 @@
 ## Details  
 
 **Participating Actors:**  Patient  
-**Goals:**  Patient can quickly cycle through photos related to a problem.
-**Triggers:**  Patient expresses intention to enter slide show of all photos related to a problem.
-**Preconditions:**  Patient is logged in and has selected a problem.
-**Post-conditions:**  Patient is returned to where they were or the problem's details.  
+**Goals:**  Patient can quickly cycle through photos related to a problem.  
+**Triggers:**  Patient expresses intention to enter slide show of all photos related to a problem.  
+**Preconditions:**  Patient is logged in and has selected a problem.  
+**Post-conditions:**  Patient is able to cycle through all photos of a given problem.  
 
 ## Flow  
 **Basic Flow:**  
