@@ -3,9 +3,9 @@
 ## Details  
 
 **Participating Actors:**  Patient  
-**Goals:**  Patient can create a record and associate that record to a problem.
-**Triggers:**  Patient expresses intention to create a new record.
-**Preconditions:**  Patient is logged in and has selected a problem.  
+**Goals:**  Patient can create a record and associate that record to a problem.  
+**Triggers:**  Patient expresses intention to create a new record.  
+**Preconditions:**  Patient is logged in and has selected a problem.    
 **Post-conditions:**  Patient is returned to where they were or the problem's details.  
 
 ## Flow  
