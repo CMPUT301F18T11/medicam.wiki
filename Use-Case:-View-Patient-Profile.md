@@ -2,7 +2,7 @@
 
 ## Details  
 
-**Participating Actors:**  Patient, Care Provider  
+**Participating Actors:**  User  
 **Goals:**  User can view the userid and contact information of a given patient profile.  
 **Triggers:**  User expresses intention to review a patient profile.  
 **Preconditions:**  User is logged into an account with permissions to view the profile and has selected a profile.  
@@ -11,7 +11,7 @@
 ## Flow  
 **Basic Flow:**  
 1. User indicates they wish to review a patient profile.
-2. User is brought to a form with patient profile details.
+2. Application displays new form where profile details are displayed.  
 
 **Alternative Flow:** 
 
