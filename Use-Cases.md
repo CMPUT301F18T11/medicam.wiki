@@ -8,8 +8,8 @@
 
 ##### Problem Related
 [Create A New Problem: P1](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-Create-A-New-Problem)  
-[Edit A Patient's Problem: P2](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-Edit-A-Patient's-Problem)  
-[Delete A Patient's Problem: P3](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-Delete-A-Patient's-Problem)  
+[Edit A Patient's Problem: P4](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-Edit-A-Patient's-Problem)  
+[Delete A Patient's Problem: P5](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-Delete-A-Patient's-Problem)  
 
 ##### Record Related
 [Patient Create Record To A Problem](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-Patient-Creates-A-Record-To-A-Problem)  
