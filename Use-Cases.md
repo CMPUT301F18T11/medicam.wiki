@@ -13,6 +13,7 @@
 
 ##### Record Related
 [Patient Create Record To A Problem: P4](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-Patient-Creates-A-Record-To-A-Problem)  
+[Choose Body Part for a Record: P9](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-Choose-Body-Part-for-a-Record)  
 
 ##### Profile Related
 [Create Patient Profile: P5](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-Create-Patient-Profile)  
