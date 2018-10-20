@@ -1,4 +1,4 @@
-# Use Case: View Records of a Problem (ID: TEMPLATE)
+# Use Case: View Records of a Problem (ID: C7)
 
 ## Details  
 
