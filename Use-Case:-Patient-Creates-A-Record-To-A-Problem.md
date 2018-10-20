@@ -1,4 +1,4 @@
-# Use Case: Patient Creates A Record To A Problem (ID: P6)
+# Use Case: Patient Creates A Record To A Problem (ID: P4)
 
 ## Details  
 
