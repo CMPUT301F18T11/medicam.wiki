@@ -13,7 +13,6 @@
 
 ##### Record Related
 [Patient Create Record To A Problem](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-Patient-Creates-A-Record-To-A-Problem)  
-[View Records of a Problem](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-View-Records-of-a-Problem)  
 
 ##### Profile Related
 [Create Patient Profile](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-Create-Patient-Profile)  
@@ -43,6 +42,7 @@
 [View A Record To A Problem](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-View-A-Record-To-A-Problem)  
 [Edit A Record To A Problem](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-Edit-A-Record-To-A-Problem)  
 [Delete A Record To A Problem](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-Delete-A-Record-To-A-Problem)  
+[View Records of a Problem](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-View-Records-of-a-Problem)  
 
 ##### Profile Related
 [View Patient Profile](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-View-Patient-Profile)  
