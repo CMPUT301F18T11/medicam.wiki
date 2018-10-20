@@ -2,14 +2,18 @@
 
 ## Details  
 
-**Participating Actors:**  
-**Goals:**  
-**Triggers:**  
-**Preconditions:**  
-**Post-conditions:**  
+**Participating Actors:** Patient or Care Provider  
+**Goals:** Display list of problems related to key words  
+**Triggers:** User selects search option  
+**Preconditions:** Application displaying list of problems  
+**Post-conditions:** Application displaying a modified list of problems related to keywords  
 
 ## Flow  
 **Basic Flow:**  
+1. User selects search option.  
+2. Application displays search criteria form.  
+3. User fills form with desired options.  
+4. Application displays list of problems related to search criteria.  
 **Alternative Flow:**  
 
 
