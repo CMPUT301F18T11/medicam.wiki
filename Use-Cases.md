@@ -25,11 +25,11 @@
 ## Care Provider
 
 ##### Manage Patients
-[View Patients Assigned](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-View-Patients-Assigned)   
-[Add Patients Assigned](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-Add-Patient-Assigned)  
+[View Patients Assigned: CP1](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-View-Patients-Assigned)   
+[Add Patients Assigned: CP2](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-Add-Patient-Assigned)  
 
 ##### Interact Patients
-[Create A Comment Record To A Problem](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-Create-A-Comment-Record-To-A-Problem)
+[Create A Comment Record To A Problem: CP3](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-Create-A-Comment-Record-To-A-Problem)
 
 ## Common
 
