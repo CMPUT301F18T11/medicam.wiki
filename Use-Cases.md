@@ -36,6 +36,7 @@
 ##### Problem Related
 [View A Problem: C1](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-View-A-Problem)  
 [View List of Problems: C2](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-View-List-of-Problems)  
+[Searching List of Problems](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-Searching-List-of-Problems)  
 
 ##### Record Related
 [Create A Record To A Problem: C3](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-Create-A-Record-To-A-Problem)  
@@ -44,6 +45,7 @@
 [Delete A Record To A Problem: C6](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-Delete-A-Record-To-A-Problem)  
 [View Records of a Problem: C7](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-View-Records-of-a-Problem)  
 [View Body Location: C11](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-View-Body-Location)  
+[Searching List of Records](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-Searching-List-of-Records)  
 
 ##### Profile Related
 [View Patient Profile: C8](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-View-Patient-Profile)  
