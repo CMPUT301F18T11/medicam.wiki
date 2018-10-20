@@ -26,8 +26,8 @@
 ### Searching
 | Use Case | US 04.01.01 | US 04.01.01 | US 04.01.01 |
 |----------|:-----------:|:-----------:|:-----------:|
-| Searching list of Records|             |             |             |
-| Searching list of Records|             |             |             |
+| Searching list of Records|      x       |      x       |      x       |
+| Searching list of Problems|      x       |      x       |      x       |
 ### Patient Assigned
 | Use Case               | US 06.01.01 |
 |------------------------|:-----------:|
