@@ -49,6 +49,6 @@
 ## Relationships
 **Includes:**  
 **Extends:**  Create A Record To A Problem  
-**Related Artifacts:**  View A Record To A Problem  
+**Related Artifacts:**  View List of Records  
 **Notes:**  
 **Open Issues:**  
