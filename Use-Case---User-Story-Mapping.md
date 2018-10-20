@@ -68,6 +68,7 @@
 ### Body-Locations
 | Use Case | US 11.01.01 | US 11.02.01 | US 11.03.01 | US 11.04.01 |
 |----------|:-----------:|:-----------:|:-----------:|-------------|
-| TODO     |             |             |             |             |
-| TODO     |             |             |             |             |
+| Upload Body Location Photos     |      x       |             |      x       |             |
+| Choose Body Location     |             |      x       |             |             |
+| View Body Location     |             |             |             |       x      |
 |          |             |             |             |             |
