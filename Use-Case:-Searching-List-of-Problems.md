@@ -13,7 +13,8 @@
 1. User selects search option.  
 2. Application displays search criteria form.  
 3. User fills form with desired options.  
-4. Application displays list of problems related to search criteria.  
+4. Application displays list of problems related to search criteria. 
+   
 **Alternative Flow:**  
 
 
@@ -23,7 +24,7 @@
 **Constraints:**  
 
 ## Relationships
-**Includes:**  
+**Includes:** Viewing a List of Problems  
 **Extends:**  
 **Related Artifacts:**  
 **Notes:**  
