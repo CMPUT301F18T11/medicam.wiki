@@ -1,4 +1,4 @@
-# Use Case: View Photo Slideshow Related To A Problem (ID: P7)  
+# Use Case: View Photo Slideshow Related To A Problem (ID: C10)  
 
 ## Details  
 
