@@ -53,6 +53,6 @@
 ## Relationships
 **Includes:**  
 **Extends:**  
-**Related Artifacts:**  View A Problem, View List of Problems  
+**Related Artifacts:**  View List of Problems  
 **Notes:**  
 **Open Issues:**  
