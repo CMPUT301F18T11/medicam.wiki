@@ -20,7 +20,7 @@
 
 ##### Photos Related
 [Add Body Location Photograph: P7](https://github.com/CMPUT301F18T11/medicam/wiki/Add-Body-Location-Photograph)  
-[Choose Body Location: P8](https://github.com/CMPUT301F18T11/medicam/wiki/Choose-Body-Location)   
+[Choose Body Location: P8](https://github.com/CMPUT301F18T11/medicam/wiki/Choose-Body-Location)  
 
 ## Care Provider
 
