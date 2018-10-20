@@ -21,7 +21,6 @@
 ##### Photos Related
 [Add Body Location Photograph: P7](https://github.com/CMPUT301F18T11/medicam/wiki/Add-Body-Location-Photograph)  
 [Choose Body Location: P8](https://github.com/CMPUT301F18T11/medicam/wiki/Choose-Body-Location)   
-[View Body Location: P9](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-View-Body-Location)  
 
 ## Care Provider
 
@@ -44,6 +43,7 @@
 [Edit A Record To A Problem: C5](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-Edit-A-Record-To-A-Problem)  
 [Delete A Record To A Problem: C6](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-Delete-A-Record-To-A-Problem)  
 [View Records of a Problem: C7](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-View-Records-of-a-Problem)  
+[View Body Location: C11](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-View-Body-Location)  
 
 ##### Profile Related
 [View Patient Profile: C8](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-View-Patient-Profile)  
