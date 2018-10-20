@@ -13,6 +13,7 @@
 1. User selects a problem from list of problems.  
 2. System displays list of records associated to problem.  
 3. User interacts with list of records.  
+  
 **Alternative Flow:**  
 3.1.1 User selects a record.  
 3.2.1 System displays details of record.  
