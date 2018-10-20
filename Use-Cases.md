@@ -34,21 +34,21 @@
 ## Common
 
 ##### Problem Related
-[View A Problem](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-View-A-Problem)  
-[View List of Problems](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-View-List-of-Problems)  
+[View A Problem: C1](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-View-A-Problem)  
+[View List of Problems: C2](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-View-List-of-Problems)  
 
 ##### Record Related
-[Create A Record To A Problem](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-Create-A-Record-To-A-Problem)  
-[View A Record To A Problem](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-View-A-Record-To-A-Problem)  
-[Edit A Record To A Problem](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-Edit-A-Record-To-A-Problem)  
-[Delete A Record To A Problem](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-Delete-A-Record-To-A-Problem)  
-[View Records of a Problem](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-View-Records-of-a-Problem)  
+[Create A Record To A Problem: C3](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-Create-A-Record-To-A-Problem)  
+[View A Record To A Problem: C4](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-View-A-Record-To-A-Problem)  
+[Edit A Record To A Problem: C5](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-Edit-A-Record-To-A-Problem)  
+[Delete A Record To A Problem: C6](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-Delete-A-Record-To-A-Problem)  
+[View Records of a Problem: C7](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-View-Records-of-a-Problem)  
 
 ##### Profile Related
-[View Patient Profile](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-View-Patient-Profile)  
+[View Patient Profile: C8](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-View-Patient-Profile)  
 
 ##### Map Related
-[View Map Of Recorded GeoLocations](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-View-Map-Of-Recorded-GeoLocations)  
+[View Map Of Recorded GeoLocations: C9](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-View-Map-Of-Recorded-GeoLocations)  
 
 ##### View Related
-[View Photo Slideshow Related To A Problem](https://github.com/CMPUT301F18T11/medicam/wiki/Use-case:-View-Photo-Slideshow-Related-To-A-Problem)    
+[View Photo Slideshow Related To A Problem: C10](https://github.com/CMPUT301F18T11/medicam/wiki/Use-case:-View-Photo-Slideshow-Related-To-A-Problem)    
