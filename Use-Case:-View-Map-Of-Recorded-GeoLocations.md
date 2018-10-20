@@ -1,4 +1,4 @@
-# Use Case: View Map Of Recorded GeoLocations (ID: C5)
+# Use Case: View Map Of Recorded GeoLocations (ID: C9)
 
 ## Details  
 
