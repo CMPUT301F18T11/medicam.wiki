@@ -36,6 +36,6 @@
 ## Relationships
 **Includes:**  
 **Extends:**  
-**Related Artifacts:**  View a Problem  
+**Related Artifacts:**  Edit a Patient's Problem 
 **Notes:**  
 **Open Issues:**  
