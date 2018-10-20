@@ -13,7 +13,7 @@
 ### Record Details
 | Use Case                                | US 02.01.01 | US 02.02.01 | US 02.03.01 | US 02.04.01 | US 02.05.01 | US 02.06.01 | US 02.07.01 | US 02.08.01 | US 02.09.01 | US 02.10.01 |
 |-----------------------------------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:|
-| TODO                                    |      x      |             |             |             |             |             |             |             |             |             |
+| View Records of a Problem                                    |      x      |             |             |             |             |             |             |             |             |             |
 | Patient - Add Records To Problems       |             |      x      |      x      |      x      |      x      |      x      |             |      x      |      x      |             |
 | Care Provider - Add Records To Problems |             |             |             |             |             |             |      x      |             |             |             |
 | View Slide Show Related To A Problem    |             |             |             |             |             |             |             |             |             |      x      |
