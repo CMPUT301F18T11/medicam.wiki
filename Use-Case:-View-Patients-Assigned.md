@@ -1,4 +1,4 @@
-# Use Case: View Patients Assigned (ID: CP2)
+# Use Case: View Patients Assigned (ID: CP1)
 
 ## Details  
 
