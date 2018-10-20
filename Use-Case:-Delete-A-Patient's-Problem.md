@@ -36,6 +36,6 @@
 ## Relationships
 **Includes:**  
 **Extends:**  
-**Related Artifacts:**  View List of Problems  
+**Related Artifacts:**  View a Problem  
 **Notes:**  
 **Open Issues:**  
