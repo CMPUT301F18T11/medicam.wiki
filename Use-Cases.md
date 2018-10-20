@@ -8,19 +8,19 @@
 
 ##### Problem Related
 [Create A New Problem: P1](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-Create-A-New-Problem)  
-[Edit A Patient's Problem: P4](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-Edit-A-Patient's-Problem)  
-[Delete A Patient's Problem: P5](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-Delete-A-Patient's-Problem)  
+[Edit A Patient's Problem: P2](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-Edit-A-Patient's-Problem)  
+[Delete A Patient's Problem: P3](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-Delete-A-Patient's-Problem)  
 
 ##### Record Related
-[Patient Create Record To A Problem: P6](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-Patient-Creates-A-Record-To-A-Problem)  
+[Patient Create Record To A Problem: P4](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-Patient-Creates-A-Record-To-A-Problem)  
 
 ##### Profile Related
-[Create Patient Profile: P8](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-Create-Patient-Profile)  
-[Edit Patient Profile: P9](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-Edit-Patient-Profile)   
+[Create Patient Profile: P5](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-Create-Patient-Profile)  
+[Edit Patient Profile: P6](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-Edit-Patient-Profile)   
 
 ##### Photos Related
-[Add Body Location Photograph](https://github.com/CMPUT301F18T11/medicam/wiki/Add-Body-Location-Photograph)  
-[Choose Body Location](https://github.com/CMPUT301F18T11/medicam/wiki/Choose-Body-Location)   
+[Add Body Location Photograph: P7](https://github.com/CMPUT301F18T11/medicam/wiki/Add-Body-Location-Photograph)  
+[Choose Body Location: P8](https://github.com/CMPUT301F18T11/medicam/wiki/Choose-Body-Location)   
 
 ## Care Provider
 
