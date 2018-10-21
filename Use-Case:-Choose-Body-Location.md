@@ -37,5 +37,5 @@
 8.2 Application defers server update until connection is restored.  
 
 **Qualities:**  
-**Extends:** Edit Record, Create Record 
+**Extends:** Edit Record, Create Record   
 **Constraints:**  
