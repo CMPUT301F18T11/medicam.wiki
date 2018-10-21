@@ -42,4 +42,5 @@
 10.2 Application defers server update until connection is restored.  
 
 **Qualities:**  
+**Extends:** Edit Patient Profile 
 **Constraints:**  
