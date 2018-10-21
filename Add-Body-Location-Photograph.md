@@ -32,7 +32,7 @@ Phone must have camera usable by application.
 
 ## Relationships
 **Includes:**  
-**Extends:**  
+**Extends:** Edit Patient Profile, Create Patient Profile  
 **Related Artifacts:**  
 **Notes:**  
 **Open Issues:**  
