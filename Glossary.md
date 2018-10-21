@@ -1,5 +1,15 @@
 # Glossary
 
+### Body Location Pictures
+
+A body location picture(s) are front and back body-location pictures that the patient takes. These pictures are used so that the patient can indicate where photo records are taken on the patient's body. Body location pictures are the paper-doll-cut-out that the patient can click to select a body part. Body location photos can be of a the whole body or a specific body part. 
+
+A patient can:
+1. Upload at least front and back body-locations pictures
+2. Click a point on a body-location picture to indicate where problem is
+3. Have at least 2 body location pictures 
+
+
 ### **Problem**
 
 A problem is a case that a user creates with the intent to keep track of any medical issues that the user may have. A problem is denoted with a title (min 30 chars), date started, and a brief description (max 300 chars). A user may have more than 1 problem at a time. 
@@ -46,4 +56,5 @@ A patient and care provider can:
 2. Able to retrieve contact information when a username is shown
 
 
+### Copyright
 Copyright License goes here
