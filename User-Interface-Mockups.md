@@ -27,19 +27,21 @@ Comments: Caregiver's view for when they are adding a new patient to their reper
 
 Comments: When a Caregiver selects a Patient, they are displayed that patients list of problems. This design mirrors the Patient's Problem page, but with a bonus title that helps the caregiver remember which patient they are viewing.
 
+
+### Caregiver - Patient A's Records
+
+<img src="https://github.com/CMPUT301F18T11/medicam/blob/master/doc/StoryBoard/StoryBoard_Files/Caregiver%20-%2004%20Patient%20A's%20Record%201%20-%2001%20w_comment.png" width=25% height=25% />
+<img 
+
 ### Caregiver - Patient A's Description Pop-Up
 
 <img src="https://github.com/CMPUT301F18T11/medicam/blob/master/doc/StoryBoard/StoryBoard_Files/Caregiver%20-%2003b%20Patient%20A's%20Problem%201%20-%20Record%201%20-%2001%20Popup.png" width=25% height=25% />
 
 Comments: While a caretaker is viewing a pr
 
-### Caregiver - Patient A's Records
-
-<img src="https://github.com/CMPUT301F18T11/medicam/blob/master/doc/StoryBoard/StoryBoard_Files/Caregiver%20-%2004%20Patient%20A's%20Record%201%20-%2001%20w_comment.png" width=25% height=25% />
-<img src="https://github.com/CMPUT301F18T11/medicam/blob/master/doc/StoryBoard/StoryBoard_Files/Caregiver%20-%2004%20Patient%20A's%20Record%201%20-%2000%20Main.png" width=25% height=25% />
+src="https://github.com/CMPUT301F18T11/medicam/blob/master/doc/StoryBoard/StoryBoard_Files/Caregiver%20-%2004%20Patient%20A's%20Record%201%20-%2000%20Main.png" width=25% height=25% />
 
 Comments:  
-
 
 
 ### Caregiver - Add Comment
