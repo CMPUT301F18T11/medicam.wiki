@@ -28,7 +28,7 @@ A care provider can:
 
 ### Record
 
-A record is a list that a user may attach to a problem. A record may contain photos, locations, and comments. A record belongs can belong to more than 1 problem (Don't know if this is correct) and there may be more than 1 record per problem. Each record contains a timestamp.
+A record is a list that a user may attach to a problem. A record may contain photos, locations, and comments. A record  may belong to more than 1 problem and there may be more than 1 record per problem. Each record contains a timestamp.
 
 A patient can:
 1.  View all of the records of a given problem, including its title, description, photos, etc.
@@ -49,7 +49,7 @@ A user is a user that log-in's with their unique userid. Each user must have a u
 * Care provider - A care provider is a user that is able to view their patient's problems and add patients they are assigned to. 
 
 ### User Profile
-Each user has a user profile. A user profile contains a unique userid (MIN 8 chars) and contact information. Contact information includes an email address and a phone number
+Each user has a user profile. A user profile contains a unique userid (MIN 8 chars) and contact information. Contact information includes an email address and a phone number.
 
 A patient and care provider can:
 1. Edit the contact information of their profile
@@ -57,4 +57,17 @@ A patient and care provider can:
 
 
 ### Copyright
-Copyright License goes here
+Copyright (C) 2018 Amy Mallon, Erik Lewis, Gustavo Ortega, Maxime Houle, Zixuan Pang
+
+    This program is free software: you can redistribute it and/or modify
+    it under the terms of the GNU General Public License as published by
+    the Free Software Foundation, either version 3 of the License, or
+    (at your option) any later version.
+
+    This program is distributed in the hope that it will be useful,
+    but WITHOUT ANY WARRANTY; without even the implied warranty of
+    MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+    GNU General Public License for more details.
+
+    You should have received a copy of the GNU General Public License
+    along with this program.  If not, see <http://www.gnu.org/licenses/>.
