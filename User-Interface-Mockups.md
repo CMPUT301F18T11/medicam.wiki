@@ -12,36 +12,34 @@
 <img src="https://github.com/CMPUT301F18T11/medicam/blob/master/doc/StoryBoard/StoryBoard_Files/Caregiver%20-%2000%20Main%20Patientlist%2001.png" width=25% height=25% />
 <img src="https://github.com/CMPUT301F18T11/medicam/blob/master/doc/StoryBoard/StoryBoard_Files/Caregiver%20-%2000%20Main%20Patientlist%2002.png" width=25% height=25% />
 
-Comments: Caregivers view of their current list of patients.
+Comments:  
 
 ### Caregiver - Add Patient
 
 <img src="https://github.com/CMPUT301F18T11/medicam/blob/master/doc/StoryBoard/StoryBoard_Files/Caregiver%20-%2001%20Add%20Patient%2001.png" width=25% height=25% />
 <img src="https://github.com/CMPUT301F18T11/medicam/blob/master/doc/StoryBoard/StoryBoard_Files/Caregiver%20-%2001%20Add%20Patient%2002.png" width=25% height=25% />
 
-Comments: Caregiver's view for when they are adding a new patient to their repertoire 
+Comments:  
 
 ### Caregiver - Patient A's Problem Main
 
 <img src="https://github.com/CMPUT301F18T11/medicam/blob/master/doc/StoryBoard/StoryBoard_Files/Caregiver%20-%2002%20Patient%20A's%20Problems%20-%20Main.png" width=25% height=25% />
 
-Comments: When a Caregiver selects a Patient, they are displayed that patients list of problems. This design mirrors the Patient's Problem page, but with a bonus title that helps the caregiver remember which patient they are viewing.
+Comments:  
 
-
-### Caregiver - Patient A's Records
-
-<img src="https://github.com/CMPUT301F18T11/medicam/blob/master/doc/StoryBoard/StoryBoard_Files/Caregiver%20-%2004%20Patient%20A's%20Record%201%20-%2001%20w_comment.png" width=25% height=25% />
-<img 
-
-### Caregiver - Patient A's Description Pop-Up
+### Caregiver - Patient A's Problem Record
 
 <img src="https://github.com/CMPUT301F18T11/medicam/blob/master/doc/StoryBoard/StoryBoard_Files/Caregiver%20-%2003b%20Patient%20A's%20Problem%201%20-%20Record%201%20-%2001%20Popup.png" width=25% height=25% />
 
-Comments: While a caretaker is viewing a pr
+Comments:  
 
-src="https://github.com/CMPUT301F18T11/medicam/blob/master/doc/StoryBoard/StoryBoard_Files/Caregiver%20-%2004%20Patient%20A's%20Record%201%20-%2000%20Main.png" width=25% height=25% />
+### Caregiver - Patient A's Record 1
+
+<img src="https://github.com/CMPUT301F18T11/medicam/blob/master/doc/StoryBoard/StoryBoard_Files/Caregiver%20-%2004%20Patient%20A's%20Record%201%20-%2000%20Main.png" width=25% height=25% />
+<img src="https://github.com/CMPUT301F18T11/medicam/blob/master/doc/StoryBoard/StoryBoard_Files/Caregiver%20-%2004%20Patient%20A's%20Record%201%20-%2001%20w_comment.png" width=25% height=25% />
 
 Comments:  
+
 
 
 ### Caregiver - Add Comment
