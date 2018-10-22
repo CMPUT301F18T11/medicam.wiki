@@ -1,5 +1,5 @@
 # Use Case and User Story Implementation Roadmap
-#### [**Project TODO list***](https://github.com/orgs/CMPUT301F18T11/projects/1)  
+#### [**Project TODO list**](https://github.com/orgs/CMPUT301F18T11/projects/1)  
 ## To Be Implemented by Part 4:
 ##### ListViews
 1. [**US 01.02.01 for C2**](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-View-List-of-Problems) 
