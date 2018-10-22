@@ -57,7 +57,7 @@ A patient and care provider can:
 
 
 ### Copyright
-Copyright (C) 2018 Amy Mallon, Daniel Zhou, Erik Lewis, Gustavo Ortega, Maxime Houle, Zixuan Pang
+Copyright (C) 2018 Amy Mallon, Shouyang Zhou, Erik Lewis, Gustavo Ortega, Maxime Houle, Zixuan Pang
 
     This program is free software: you can redistribute it and/or modify
     it under the terms of the GNU General Public License as published by
