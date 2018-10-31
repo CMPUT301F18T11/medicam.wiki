@@ -7,5 +7,5 @@ Welcome to the medicam wiki!
 [**Story Boards**](https://github.com/CMPUT301F18T11/medicam/wiki/Story-boards)  
 [**Release Planning**](https://github.com/CMPUT301F18T11/medicam/wiki/Release-Schedule)  
 [**Glossary**](https://github.com/CMPUT301F18T11/medicam/wiki/Glossary)  
-[**Information Sources**](https://github.com/CMPUT301F18T11/medicam/wiki/Information-Sources)
-[**UML Diagrams](https://github.com/CMPUT301F18T11/medicam/wiki/UML-Diagrams)
+[**Information Sources**](https://github.com/CMPUT301F18T11/medicam/wiki/Information-Sources)  
+[**UML Diagrams**](https://github.com/CMPUT301F18T11/medicam/wiki/UML-Diagrams)
