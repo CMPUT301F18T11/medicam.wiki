@@ -33,4 +33,5 @@
 **Notes:**  
 **Open Issues:**  
 **Related User Stories:**  
-US 02.01.01
+US 02.01.01  
+US 08.01.01  
