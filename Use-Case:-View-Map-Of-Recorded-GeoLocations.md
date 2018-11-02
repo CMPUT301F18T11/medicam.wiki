@@ -29,4 +29,5 @@
 **Notes:**  
 **Open Issues:**  
 **Related User Stories:**  
-US 10.02.01	US 10.03.01
+US 10.02.01  
+US 10.03.01  
