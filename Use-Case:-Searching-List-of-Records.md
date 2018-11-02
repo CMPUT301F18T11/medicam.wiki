@@ -30,4 +30,4 @@
 **Notes:**  
 **Open Issues:**  
 **Related User Stories:**  
-US 04.01.01	US 04.01.01	US 04.01.01
+US 04.01.01	US 04.01.02	US 04.01.03
