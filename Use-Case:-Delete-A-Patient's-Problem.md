@@ -39,3 +39,5 @@
 **Related Artifacts:**  Edit a Patient's Problem 
 **Notes:**  
 **Open Issues:**  
+**Related User Stories:**  
+US 01.04.01  
