@@ -39,5 +39,5 @@
 **Qualities:**  
 **Extends:** Edit Record, Create Record   
 **Constraints:**  
-**Related User Stories: **  
+**Related User Stories:**  
 US 11.02.01  
