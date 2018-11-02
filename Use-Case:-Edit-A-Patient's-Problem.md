@@ -59,3 +59,6 @@
 **Related Artifacts:**  View A Problem, Delete A Patient's Problem  
 **Notes:**  
 **Open Issues:**  
+**Related User Stories:**  
+US 01.01.02  
+US 01.01.03  
