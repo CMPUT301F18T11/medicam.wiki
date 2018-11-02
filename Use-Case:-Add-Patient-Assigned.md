@@ -43,3 +43,5 @@
 **Related Artifacts:**  View Patients Assigned  
 **Notes:**  
 **Open Issues:**  
+**Related User Stores:**  
+US 07.01.01  
