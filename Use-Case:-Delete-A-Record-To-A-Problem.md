@@ -30,3 +30,5 @@
 **Related Artifacts:**  View A Record To A Problem,  Edit A Record To A Problem  
 **Notes:**  
 **Open Issues:**  
+**Related User Stories:**  
+US 09.01.01	US 09.01.02 US 09.03.01
