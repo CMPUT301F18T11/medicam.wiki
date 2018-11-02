@@ -37,3 +37,6 @@
 **Related Artifacts:**  View A Record To A Problem  
 **Notes:**  
 **Open Issues:**  
+**Related User Stories:**  
+US 08.01.01  
+US 02.07.01  
