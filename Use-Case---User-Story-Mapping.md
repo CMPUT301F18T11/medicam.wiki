@@ -4,7 +4,7 @@
 ### Task Basics
 | Use Case                           | US 01.01.01 | US 01.01.02 | US 01.01.03 | US 01.02.01 | US 01.03.01 | US 01.04.01 | US 01.05.01 |
 |------------------------------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:|
-| Patient Creates A Problem          |      x      |      x      |      x      |             |             |             |             |
+| Create A Problem          |      x      |      x      |      x      |             |             |             |             |
 | Edit A Patient's Problem           |             |      x      |      x      |             |      x      |             |             |
 | View List Of Problems              |             |             |             |      x      |             |             |             |
 | Delete A Patient's Problem         |             |             |             |             |             |      x      |             |
