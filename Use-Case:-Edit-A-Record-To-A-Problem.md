@@ -56,3 +56,5 @@
 **Related Artifacts:**  View A Record To A Problem,  Delete A Record To A Problem  
 **Notes:**  
 **Open Issues:**  
+**Related User Stories:**  
+US 09.01.01	US 09.01.02
