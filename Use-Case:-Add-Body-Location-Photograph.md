@@ -36,3 +36,6 @@ Phone must have camera usable by application.
 **Related Artifacts:**  
 **Notes:**  
 **Open Issues:**  
+**Related User Stories: **  
+US 11.01.01   
+US 11.03.01 
