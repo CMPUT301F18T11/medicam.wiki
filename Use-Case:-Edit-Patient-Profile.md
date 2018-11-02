@@ -37,3 +37,5 @@
 **Related Artifacts:**  View Patient Profile  
 **Notes:**  
 **Open Issues:**  
+**Related User Stories: **  
+US 03.02.01  
