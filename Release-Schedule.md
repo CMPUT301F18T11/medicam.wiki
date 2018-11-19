@@ -1,11 +1,13 @@
 # Use Case and User Story Implementation Roadmap
 #### [**Project TODO list**](https://github.com/orgs/CMPUT301F18T11/projects/1)  
 ## To Be Implemented by Part 4:
-##### ListViews
+##### ListViews 
+###### (To Be Finished: November 12th)
 1. [**US 01.02.01 for C2**](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-View-List-of-Problems) 
 2. [**US 06.01.01 for CP1**](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-View-Patients-Assigned)
 3. [**US 02.01.01 for C7**](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-View-Records-of-a-Problem)
-##### Problem CRUD 
+##### Problem CRUD
+###### (To Be Finished: November 10th)
 2. [**US 01.01.01, US 09.01.01 for Problem P1**](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-Create-A-New-Problem)  
 3. [**US 01.05.01 for Problem P4**](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-Patient-Creates-A-Record-To-A-Problem)  
 4. [**US 01.04.01 for Problem P2**](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-Edit-A-Patient's-Problem)  
@@ -13,12 +15,15 @@
 6. [**US 03.01.01, US 03.01.03 for Problem P5**](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-Create-Patient-Profile)  
 7. [**US 03.02.01 for Problem P6**](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-Edit-Patient-Profile)
 #### Caregiver Specific
+###### (To Be Finished: November 16th)
 8. [**US 07.01.01 for CP2**](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-Add-Patient-Assigned)  
 9. [**US 07.01.02 for C2**](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-View-List-of-Problems)
 10. [**US 07.01.03 for CP3**](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-Create-A-Comment-Record-To-A-Problem)
 #### Photos
+###### (To Be Finished: November 10th)
 11. [**US 09.02.01 for C1**](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-View-A-Problem)
 #### Entry Restrictions
+###### (To Be Finished: November 10th)
 14. **US 09.03.01: As a sys admin, I want each photograph to be under 65536 bytes in size.**
 
 
