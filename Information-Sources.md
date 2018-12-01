@@ -1,6 +1,8 @@
 ## External Resources
 ProblemListAdapter resource: https://www.youtube.com/watch?v=E6vE8fqQPTE
 
+ImageAdapter resource: https://www.youtube.com/watch?v=Q2FPDI99-as
+
 ## External Sources
 User definition source: https://en.wikipedia.org/wiki/User_(computing)
 User profile definition source: https://en.wikipedia.org/wiki/User_profile
