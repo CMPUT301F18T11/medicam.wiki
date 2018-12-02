@@ -8,6 +8,6 @@ Welcome to the medicam wiki!
 [**Release Planning**](https://github.com/CMPUT301F18T11/medicam/wiki/Release-Schedule)  
 [**Glossary**](https://github.com/CMPUT301F18T11/medicam/wiki/Glossary)  
 [**Information Sources**](https://github.com/CMPUT301F18T11/medicam/wiki/Information-Sources)  
-[**UML Diagrams**](https://github.com/CMPUT301F18T11/medicam/wiki/UML-Diagrams)
+[**UML Diagrams**](https://github.com/CMPUT301F18T11/medicam/wiki/UML-Diagrams)  
 [**Wow Factors**](https://github.com/CMPUT301F18T11/medicam/wiki/Wow-Factors)  
 [**Reuse Statement**](https://github.com/CMPUT301F18T11/medicam/wiki/Reuse-Statement)  
