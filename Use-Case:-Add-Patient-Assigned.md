@@ -16,6 +16,9 @@
 4. Application navigates to new form where they can review their assigned patients.  
 
 **Alternative Flow:** 
+3.1 Care Provider submits a short id code.
+
+
 ## Exceptions & Qualities & Constraints
 **Exceptions:**  
 
@@ -45,3 +48,4 @@
 **Open Issues:**  
 **Related User Stores:**  
 US 07.01.01  
+US 03.06.01
