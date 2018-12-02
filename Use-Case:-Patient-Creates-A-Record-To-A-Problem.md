@@ -14,7 +14,7 @@
 3. Patient may add a title.
 4. Patient may add a photos, they are queried the photo’s location or to take a photo.
 5. Patient may add a geo-location, they are queried for the location.
-6. Patient may add a body-location, they are queried for the location.
+6. Patient may add a body-location photo reference, they are queried for the location.
 7. Patient may add a comment, they are queried for the comment.
 8. Patient submits the form to create a record for a problem.
 9. Application navigates to form to view the created record.  
@@ -59,3 +59,4 @@ US 09.01.02
 US 09.03.01  
 US 10.01.01  
 US 08.01.01  
+US 11.05.01 
