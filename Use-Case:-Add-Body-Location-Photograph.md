@@ -15,7 +15,8 @@
 3. Patient takes the photograph.  
 4. Application receives photograph from camera system, displays to patient and prompts Patient to confirm.  
 5. Patient confirms image.  
-6. Application uploads image to server, and updates the profile of the user.  
+6. Patient may choose to label the image.  
+7. Application uploads image to server, and updates the profile of the user.  
 **Alternative Flow:**  
  
 ## Exceptions & Qualities & Constraints
@@ -39,4 +40,5 @@ Phone must have camera usable by application.
 **Related User Stories:**  
 US 11.01.01   
 US 11.03.01 
-US 08.01.01
+US 08.01.01  
+US 11.06.01  
