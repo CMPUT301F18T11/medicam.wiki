@@ -1,4 +1,4 @@
-# Use Case: Add Body Location Photograph (ID: P7)
+# Use Case: Delete Body Location Photograph (ID: P9)
 
 ## Details  
 
