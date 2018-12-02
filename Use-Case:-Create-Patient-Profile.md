@@ -43,8 +43,8 @@
 **Constraints:**  
 
 * UserID must be unique.  
-* USerID must be greater than 8 characters.  
-
+* UserID must be greater than 8 characters.  
+* User does not use a password system.
 
 ## Relationships
 **Includes:**  
