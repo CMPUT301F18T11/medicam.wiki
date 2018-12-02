@@ -10,3 +10,4 @@ Welcome to the medicam wiki!
 [**Information Sources**](https://github.com/CMPUT301F18T11/medicam/wiki/Information-Sources)  
 [**UML Diagrams**](https://github.com/CMPUT301F18T11/medicam/wiki/UML-Diagrams)
 [**Wow Factors**](https://github.com/CMPUT301F18T11/medicam/wiki/Wow-Factors)
+[**Reuse Statement**](https://github.com/CMPUT301F18T11/medicam/wiki/Reuse-Statement)
