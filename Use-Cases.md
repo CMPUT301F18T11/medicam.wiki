@@ -50,7 +50,7 @@
 
 ##### Profile Related
 [View Patient Profile: C8](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-View-Patient-Profile)  
-[Log Into Profile : C11](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-Log-In-To-User-Account)  
+[Log Into Profile : C12](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-Log-In-To-User-Account)  
 
 
 ##### Map Related
