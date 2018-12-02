@@ -22,6 +22,7 @@
 ##### Photos Related
 [Add Body Location Photograph: P7](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-Add-Body-Location-Photograph)  
 [Choose Body Location: P8](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-Choose-Body-Location)  
+[Delete Body Location Photograph: P9](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-Remove-body-Location-Photograph-(ID:-P9))  
 
 ## Care Provider
 
