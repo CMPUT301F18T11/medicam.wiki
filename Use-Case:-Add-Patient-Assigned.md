@@ -15,7 +15,7 @@
 3. Care Provider submits the patient’s userid.  
 4. Application navigates to new form where they can review their assigned patients.  
 
-**Alternative Flow:** 
+**Alternative Flow:**   
 3.1 Care Provider submits a short id code instead of a user id.  
 
 
