@@ -18,7 +18,7 @@
 
 
 **Alternative Flow:** 
-
+3.1 User enters a short id instead.
 
 ## Exceptions & Qualities & Constraints
 **Exceptions:**  
@@ -45,3 +45,4 @@ US 03.01.02
 US 03.01.03  
 US 03.04.01  
 US 03.05.01
+US 03.06.01
