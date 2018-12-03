@@ -51,6 +51,14 @@
 9. [**US 11.02.01 for P8**](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-Choose-Body-Location)
 10. [**US 11.04.01 for C11**](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-View-Body-Location)
 ###### (To Be Finished: December 3rd)
+#### On-the-fly user story additions
+11. [**US 03.04.01, US 03.05.01, US 03.06.01 for C12**](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-Log-In-To-User-Account)  
+12. [**US 03.06.01, US 03.07.01 for CP2**](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-Add-Patient-Assigned)  
+13. **US 11.05.01, US 11.06.01, US 11.07.01, US 11.08.01, US 11.09.01 for:**  
+- [P7](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-Add-Body-Location-Photograph)  
+- [P8](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-Choose-Body-Location)  
+- [P9](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-Remove-body-Location-Photograph-(ID:-P9))
+###### (To Be Finished: December 3rd)
 
 ## User Story index for reference
 
