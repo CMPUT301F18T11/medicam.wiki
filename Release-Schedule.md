@@ -1,5 +1,7 @@
 # Use Case and User Story Implementation Roadmap
-#### [**Project TODO list**](https://github.com/orgs/CMPUT301F18T11/projects/1)  
+#### [**Project TODO list**](https://github.com/orgs/CMPUT301F18T11/projects/1)
+#### [**UP TO DATE RELEASE PLANNING CAN BE FOUND IN THE ISSUES LOG**](https://github.com/CMPUT301F18T11/medicam/milestones)  
+
 ## To Be Implemented by Part 4:
 ##### ListViews 
 ###### (To Be Finished: November 12th)
