@@ -16,9 +16,9 @@ Purpose: Used for android persistence controllers, talks to elastic search REST 
 Location: In package "ca.ualberta.cmput301f18t11.medicam.controllers"
 
 ### CameraKit
-https://github.com/CameraKit
-Purpose: Provide a stable base for building a custom camera activity on.
-Location: Used in "ca.ualberta.cmput301f18t11.medicam.activities.CustomCameraActivity".
+https://github.com/CameraKit 
+Purpose: Provide a stable base for building a custom camera activity on. 
+Location: Used in "ca.ualberta.cmput301f18t11.medicam.activities.CustomCameraActivity". 
 
 ## Code Snippets
 Record Your Code Snippets Here If You Used AnyThing
