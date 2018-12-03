@@ -32,23 +32,24 @@
 1. [**US 01.01.02, US 09.01.02 and US 01.01.03 for Problem P2**](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-Create-A-New-Problem)  
 2. [**US 03.01.02 for Problem P5**](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-Create-Patient-Profile) 
 3. [**US 02.03.01, US 02.04.01, US 02.06.01, US 02.09.01 and US 02.10.01 for Problem P4**](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-Patient-Creates-A-Record-To-A-Problem)  
+###### (To Be Finished: November 28th)
 #### Searching 
 4. [**US 04.01.01, US 04.02.01, US 04.03.01**](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-Searching-List-of-Problems)   
 5. **US 03.03.01:** As a patient or care provider, I want to, whenever a username is shown, be able to retrieve and see its corresponding contact information.  
+###### (To Be Finished: November 28th)
 #### Geo-location
 6. [**US 10.01.01 for P4**](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-Patient-Creates-A-Record-To-A-Problem)  
 7. [**US 10.02.01 and US 10.03.01 for C4**](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-View-A-Record-To-A-Problem)
+###### (To Be Finished: December 3rd)
 #### Off-line Access
 7. [**US 08.01.01: As a patient, I want to add or edit problems and records while off the network, and have these changes synchronized once I regain connectivity.**]
+###### (To Be Finished: December 3rd)
 #### Photographs
 8. [**US 11.01.01, and US 11.03.01 for P7**](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-Add-Body-Location-Photograph)
 9. [**US 11.02.01 for P8**](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-Choose-Body-Location)
 10. [**US 11.04.01 for C11**](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-View-Body-Location)
+###### (To Be Finished: December 3rd)
 
-## Completed Items:
-_NONE_
-## Implementation Assigments:
-_TBA_
 ## User Story index for reference
 
 ### Task Basics
