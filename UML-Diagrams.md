@@ -5,4 +5,4 @@
 <img src="https://github.com/CMPUT301F18T11/medicam/blob/bb3a381c52efd41e6b0a81a47773ed66eb6a14ee/doc/UML/Medicam%20-%20Entity%20Layer%20-%20Entity%20Layer.png?raw=true" width=125% height=125% />  
 
 ### Activity layer Class Diagram
-![](https://github.com/CMPUT301F18T11/medicam/blob/master/doc/UML/Medicam%20-%20Entity%20Layer%20-%20Activity%20Layer%20V2.png)
+https://github.com/CMPUT301F18T11/medicam/blob/master/doc/UML/Medicam%20-%20Entity%20Layer%20-%20Activity%20Layer%20V2%20(1).png
