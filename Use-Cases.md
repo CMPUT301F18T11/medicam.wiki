@@ -52,7 +52,7 @@
 ##### Profile Related
 [View Patient Profile: C8](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-View-Patient-Profile)  
 [Log Into Profile : C12](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-Log-In-To-User-Account)  
-
+[Create User Profile : C13](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-Create-User-Profile)  
 
 ##### Map Related
 [View Map Of Recorded GeoLocations: C9](https://github.com/CMPUT301F18T11/medicam/wiki/Use-Case:-View-Map-Of-Recorded-GeoLocations)  
