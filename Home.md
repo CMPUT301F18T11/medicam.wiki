@@ -11,3 +11,4 @@ Welcome to the medicam wiki!
 [**UML Diagrams**](https://github.com/CMPUT301F18T11/medicam/wiki/UML-Diagrams)  
 [**Wow Factors**](https://github.com/CMPUT301F18T11/medicam/wiki/Wow-Factors)  
 [**Reuse Statement**](https://github.com/CMPUT301F18T11/medicam/wiki/Reuse-Statement)  
+[**Promotional Video (Youtube)**](https://www.youtube.com/watch?v=wdmTdp2sD8w&feature=youtu.be)  
